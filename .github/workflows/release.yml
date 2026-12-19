@@ -82,4 +82,4 @@ jobs:
         with:
           files: |
             handwrite-dist-${{ matrix.os }}.${{ runner.os == 'Windows' && 'zip' || 'tar.gz' }}
-          body: "HandWrite Generator v2.1.0 release builds."
+          body: "HandWrite Studio v2.2.0 自动构建（Windows / Linux / macOS）。推荐下载最新的 HandWrite-v2.2.0-win64.zip，完整说明见 RELEASE_NOTES_v2.2.0.md。"
