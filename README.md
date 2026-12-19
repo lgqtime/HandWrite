@@ -2,7 +2,8 @@
 
 > 手写工作室：把文字排版成自然的手写图片 / PDF，支持多页预览、随机种子复现、命令行批处理与 AI 自然语言操作；
 > v2.2 新增 **PDF / Word 文档导入 + 页面多文字框手写填充**、**真人笔迹渲染引擎** 与 **全新视觉界面**。
-> 本项目在原 [kivvi3412/HandWrite](https://github.com/kivvi3412/HandWrite) 基础上进行了 v2.x 全面升级。
+> 本项目在原 [kivvi3412/HandWrite](https://github.com/kivvi3412/HandWrite) 基础上进行了 v2.x 全面升级，并已获原作者 kivvi3412 授权独立维护（见 [PR #12](https://github.com/kivvi3412/HandWrite/pull/12) 作者回复）。
+> 独立仓库：https://github.com/lgqtime/HandWrite
 
 ![主界面](docs/v2_2_main_handwrite.png)
 
@@ -304,5 +305,6 @@ ttf_library/       字体库（可自行增删 .ttf / .otf）
 ## **许可证说明**
 
 原仓库 `kivvi3412/HandWrite` **未包含任何开源许可证文件**（无 LICENSE），按著作权法默认「保留所有权利」。
-本版本是对原项目的修改建议，原始代码与字体的版权归各自作者所有；在原作者明确补充许可证之前，请勿将本衍生版本用于独立再分发。
-第三方依赖：`handright`（BSD-3-Clause）、`PySide6`（LGPL-3.0）、`Pillow`（MIT-CMU）、`toml`（MIT）；`ttf_library` 内字体版权归各字体作者所有。
+2026-12-19 原仓库作者 kivvi3412 在 PR #12 中明确表示本项目定位为纯文本转手写工具、不打算继续更新，并同意由本仓库独立演进（「完全可以自己另开仓库独立演进，不用等这边合并」）。
+因此本仓库以 `lgqtime/HandWrite` 独立维护：保留原作者署名与来源链接；原项目代码、字体及第三方依赖的版权仍归各自作者所有。
+第三方依赖：`handright`（BSD-3-Clause）、`PySide6`（LGPL-3.0）、`Pillow`（MIT-CMU）、`toml`（MIT）、`python-docx`（MIT）、`PyMuPDF`（AGPL-3.0 / 商业许可，仅用于 PDF 渲染）；`ttf_library` 内字体版权归各字体作者所有。
